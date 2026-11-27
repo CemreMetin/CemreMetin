@@ -17,4 +17,4 @@ A few Unity games are in progress under OctoKnott.
 
 I'm looking for a junior role in games or at an early-stage startup (QA, product or operations).
 
-[LinkedIn](https://www.linkedin.com/in/cemremetinkarademir)
+[LinkedIn](https://www.linkedin.com/in/cemremetinkarademir) · [Website](https://cemremetin.xyz)
