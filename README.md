@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Cemre
 
-<!--
-**CemreMetin/CemreMetin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small apps, games and tools on my own, mostly with AI tools and not much money.
 
-Here are some ideas to get you started:
+## Live
+- **CineSpin**: a movie picker for when you can't decide → cinespin.site
+- **SideVenture**: hobby paths, Android closed beta → sideventure.site
+- **VigilRadar**: open-source global risk map → vigilradar.pages.dev
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+SideVenture and CineSpin are commercial, so their code is private.
+
+## Here on GitHub
+- **VigilRadar**: the open-source one.
+- **The Sunday Hunter trilogy**: three bots that run nightly on free GitHub Actions and look for exoplanets (TESS), dimming stars (ZTF) and buried Roman ruins (Sentinel-2). I review the results on Sundays.
+
+A few Unity games are in progress under OctoKnott.
+
+I'm looking for a junior role in games or at an early-stage startup (QA, product or operations).
+
+[LinkedIn](https://www.linkedin.com/in/cemremetinkarademir)
